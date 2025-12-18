@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278185969049",
+    "project_id": "sspot-7898c",
+    "storage_bucket": "sspot-7898c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278185969049:android:b43bf33f96feddf605bf08",
+        "android_client_info": {
+          "package_name": "com.servicespot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsxs7fnJCa_FugcUvXsP5If6MQdF3PA2c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
